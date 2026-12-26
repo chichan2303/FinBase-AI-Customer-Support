@@ -1,0 +1,122 @@
+[
+    {
+        "id": 1,
+        "question": "What is the minimum fixed deposit amount?",
+        "expected_source": "sample_1.pdf",
+        "type": "factual"
+    },
+    {
+        "id": 2,
+        "question": "What are the benefits of a fixed deposit?",
+        "expected_source": "sample_1.pdf",
+        "type": "factual"
+    },
+    {
+        "id": 3,
+        "question": "What interest rates apply to senior citizen fixed deposits?",
+        "expected_source": "sample_1.pdf",
+        "type": "numerical"
+    },
+    {
+        "id": 4,
+        "question": "What happens if a fixed deposit is withdrawn before maturity?",
+        "expected_source": "sample_1.pdf",
+        "type": "conditional"
+    },
+    {
+        "id": 5,
+        "question": "What happens when a UPI payment fails after the amount is debited?",
+        "expected_source": "sample_2.pdf",
+        "type": "factual"
+    },
+    {
+        "id": 6,
+        "question": "How long does a failed UPI transaction take to reverse?",
+        "expected_source": "sample_2.pdf",
+        "type": "numerical"
+    },
+    {
+        "id": 7,
+        "question": "What are the UPI transaction limits?",
+        "expected_source": "sample_2.pdf",
+        "type": "numerical"
+    },
+    {
+        "id": 8,
+        "question": "What happens after resetting a UPI PIN?",
+        "expected_source": "sample_2.pdf",
+        "type": "conditional"
+    },
+    {
+        "id": 9,
+        "question": "What are the annual fees for credit cards?",
+        "expected_source": "sample_3.pdf",
+        "type": "factual"
+    },
+    {
+        "id": 10,
+        "question": "What cashback benefits are available on credit cards?",
+        "expected_source": "sample_3.pdf",
+        "type": "factual"
+    },
+    {
+        "id": 11,
+        "question": "What are the eligibility conditions for credit card rewards?",
+        "expected_source": "sample_3.pdf",
+        "type": "conditional"
+    },
+    {
+        "id": 12,
+        "question": "What is the savings account interest rate?",
+        "expected_source": "sample_4.pdf",
+        "type": "numerical"
+    },
+    {
+        "id": 13,
+        "question": "What are the ATM withdrawal charges?",
+        "expected_source": "sample_4.pdf",
+        "type": "factual"
+    },
+    {
+        "id": 14,
+        "question": "What are the conditions for savings account transactions?",
+        "expected_source": "sample_4.pdf",
+        "type": "conditional"
+    },
+    {
+        "id": 15,
+        "question": "What are the personal loan foreclosure charges?",
+        "expected_source": "sample_5.pdf",
+        "type": "numerical"
+    },
+    {
+        "id": 16,
+        "question": "What is the personal loan processing fee?",
+        "expected_source": "sample_5.pdf",
+        "type": "numerical"
+    },
+    {
+        "id": 17,
+        "question": "What are the eligibility requirements for a personal loan?",
+        "expected_source": "sample_5.pdf",
+        "type": "conditional"
+    },
+    {
+        "id": 18,
+        "question": "Which documents are accepted for KYC?",
+        "expected_source": "sample_6.pdf",
+        "type": "factual"
+    },
+    {
+        "id": 19,
+        "question": "What are the requirements for Video KYC?",
+        "expected_source": "sample_6.pdf",
+        "type": "conditional"
+    },
+    {
+        "id": 20,
+        "question": "Does FinBase offer a 30-year home loan?",
+        "expected_source": null,
+        "type": "unanswerable"
+    }
+]

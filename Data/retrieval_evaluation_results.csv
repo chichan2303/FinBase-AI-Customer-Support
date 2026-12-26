@@ -1,0 +1,20 @@
+Question,Expected Source,Retrieved Sources,Precision@4,Recall@4,Reciprocal Rank
+What is the minimum fixed deposit amount?,sample_1.pdf,"['sample_1.pdf', 'sample_1.pdf', 'sample_1.pdf', 'sample_1.pdf']",1.0,1,1.0
+What are the benefits of a fixed deposit?,sample_1.pdf,"['sample_1.pdf', 'sample_1.pdf', 'sample_1.pdf', 'sample_1.pdf']",1.0,1,1.0
+What interest rates apply to senior citizen fixed deposits?,sample_1.pdf,"['sample_1.pdf', 'sample_1.pdf', 'sample_1.pdf', 'sample_1.pdf']",1.0,1,1.0
+What happens if a fixed deposit is withdrawn before maturity?,sample_1.pdf,"['sample_1.pdf', 'sample_1.pdf', 'sample_1.pdf', 'sample_1.pdf']",1.0,1,1.0
+What happens when a UPI payment fails after the amount is debited?,sample_2.pdf,"['sample_2.pdf', 'sample_2.pdf', 'sample_2.pdf', 'sample_2.pdf']",1.0,1,1.0
+How long does a failed UPI transaction take to reverse?,sample_2.pdf,"['sample_2.pdf', 'sample_2.pdf', 'sample_2.pdf', 'sample_2.pdf']",1.0,1,1.0
+What are the UPI transaction limits?,sample_2.pdf,"['sample_4.pdf', 'sample_4.pdf', 'sample_4.pdf', 'sample_4.pdf']",0.0,0,0.0
+What happens after resetting a UPI PIN?,sample_2.pdf,"['sample_2.pdf', 'sample_2.pdf', 'sample_2.pdf', 'sample_2.pdf']",1.0,1,1.0
+What are the annual fees for credit cards?,sample_3.pdf,"['sample_3.pdf', 'sample_3.pdf', 'sample_3.pdf', 'sample_3.pdf']",1.0,1,1.0
+What cashback benefits are available on credit cards?,sample_3.pdf,"['sample_3.pdf', 'sample_3.pdf', 'sample_3.pdf', 'sample_3.pdf']",1.0,1,1.0
+What are the eligibility conditions for credit card rewards?,sample_3.pdf,"['sample_3.pdf', 'sample_3.pdf', 'sample_3.pdf', 'sample_3.pdf']",1.0,1,1.0
+What is the savings account interest rate?,sample_4.pdf,"['sample_4.pdf', 'sample_4.pdf', 'sample_4.pdf', 'sample_4.pdf']",1.0,1,1.0
+What are the ATM withdrawal charges?,sample_4.pdf,"['sample_3.pdf', 'sample_3.pdf', 'sample_3.pdf', 'sample_3.pdf']",0.0,0,0.0
+What are the conditions for savings account transactions?,sample_4.pdf,"['sample_4.pdf', 'sample_4.pdf', 'sample_4.pdf', 'sample_4.pdf']",1.0,1,1.0
+What are the personal loan foreclosure charges?,sample_5.pdf,"['sample_5.pdf', 'sample_5.pdf', 'sample_5.pdf', 'sample_5.pdf']",1.0,1,1.0
+What is the personal loan processing fee?,sample_5.pdf,"['sample_5.pdf', 'sample_5.pdf', 'sample_5.pdf', 'sample_5.pdf']",1.0,1,1.0
+What are the eligibility requirements for a personal loan?,sample_5.pdf,"['sample_5.pdf', 'sample_5.pdf', 'sample_5.pdf', 'sample_5.pdf']",1.0,1,1.0
+Which documents are accepted for KYC?,sample_6.pdf,"['sample_6.pdf', 'sample_6.pdf', 'sample_6.pdf', 'sample_6.pdf']",1.0,1,1.0
+What are the requirements for Video KYC?,sample_6.pdf,"['sample_6.pdf', 'sample_6.pdf', 'sample_6.pdf', 'sample_6.pdf']",1.0,1,1.0
